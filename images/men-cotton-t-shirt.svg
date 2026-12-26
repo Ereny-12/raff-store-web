@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" fill="none">
+  <rect width="400" height="500" fill="#141417"/>
+  <rect x="24" y="24" width="352" height="452" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <line x1="200" y1="78" x2="200" y2="108" stroke="rgba(201,255,77,0.35)" stroke-width="1.5"/>
+  <ellipse cx="200" cy="390" rx="108" ry="10" fill="rgba(0,0,0,0.45)"/>
+  
+      <path d="M158 156 L108 184 L82 232 L120 250 L138 220 L138 352 L262 352 L262 220 L280 250 L318 232 L292 184 L242 156 Q200 184 158 156 Z" stroke="#e8e5dd" stroke-width="2.2" fill="#1d1d22"/>
+      <path d="M158 156 Q200 198 242 156" stroke="#c9ff4d" stroke-width="1.6" fill="none"/>
+      <line x1="138" y1="336" x2="262" y2="336" stroke="#9a9a9f" stroke-width="1.2"/>
+    
+  <text x="40" y="454" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">CLOTHES</text>
+  <text x="360" y="454" text-anchor="end" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">#11</text>
+</svg>

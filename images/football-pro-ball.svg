@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" fill="none">
+  <rect width="400" height="500" fill="#141417"/>
+  <rect x="24" y="24" width="352" height="452" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <line x1="200" y1="78" x2="200" y2="108" stroke="rgba(201,255,77,0.35)" stroke-width="1.5"/>
+  <ellipse cx="200" cy="390" rx="108" ry="10" fill="rgba(0,0,0,0.45)"/>
+  
+      <circle cx="200" cy="252" r="88" stroke="#e8e5dd" stroke-width="2.2" fill="#1d1d22"/>
+      <polygon points="200,208 234,232 221,272 179,272 166,232" stroke="#c9ff4d" stroke-width="1.6" fill="#141417"/>
+      <line x1="200" y1="208" x2="200" y2="164" stroke="#9a9a9f" stroke-width="1.6"/>
+      <line x1="234" y1="232" x2="282" y2="220" stroke="#9a9a9f" stroke-width="1.6"/>
+      <line x1="221" y1="272" x2="258" y2="318" stroke="#9a9a9f" stroke-width="1.6"/>
+      <line x1="179" y1="272" x2="142" y2="318" stroke="#9a9a9f" stroke-width="1.6"/>
+      <line x1="166" y1="232" x2="118" y2="220" stroke="#9a9a9f" stroke-width="1.6"/>
+    
+  <text x="40" y="454" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">SPORTS</text>
+  <text x="360" y="454" text-anchor="end" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">#03</text>
+</svg>

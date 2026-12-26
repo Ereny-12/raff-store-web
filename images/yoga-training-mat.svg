@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" fill="none">
+  <rect width="400" height="500" fill="#141417"/>
+  <rect x="24" y="24" width="352" height="452" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <line x1="200" y1="78" x2="200" y2="108" stroke="rgba(201,255,77,0.35)" stroke-width="1.5"/>
+  <ellipse cx="200" cy="390" rx="108" ry="10" fill="rgba(0,0,0,0.45)"/>
+  
+      <rect x="98" y="218" width="204" height="68" rx="34" stroke="#e8e5dd" stroke-width="2.2" fill="#1d1d22"/>
+      <ellipse cx="132" cy="252" rx="30" ry="34" stroke="#9a9a9f" stroke-width="1.8" fill="#141417"/>
+      <ellipse cx="132" cy="252" rx="18" ry="20" stroke="#9a9a9f" stroke-width="1.4" fill="none"/>
+      <ellipse cx="132" cy="252" rx="7" ry="8" stroke="#c9ff4d" stroke-width="1.4" fill="none"/>
+      <line x1="196" y1="218" x2="196" y2="286" stroke="#c9ff4d" stroke-width="2"/>
+      <line x1="254" y1="218" x2="254" y2="286" stroke="#c9ff4d" stroke-width="2"/>
+    
+  <text x="40" y="454" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">SPORTS</text>
+  <text x="360" y="454" text-anchor="end" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">#05</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" fill="none">
+  <rect width="400" height="500" fill="#141417"/>
+  <rect x="24" y="24" width="352" height="452" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <line x1="200" y1="78" x2="200" y2="108" stroke="rgba(201,255,77,0.35)" stroke-width="1.5"/>
+  <ellipse cx="200" cy="390" rx="108" ry="10" fill="rgba(0,0,0,0.45)"/>
+  
+      <path d="M98 274 C102 198 150 162 214 166 C268 170 302 208 312 254 L318 268 L280 274 L106 274 Z" stroke="#e8e5dd" stroke-width="2.2" fill="#1d1d22"/>
+      <path d="M150 194 L182 246 M192 182 L222 246 M236 186 L264 242" stroke="#c9ff4d" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M148 274 L168 326 L218 326 L244 274" stroke="#9a9a9f" stroke-width="1.8" fill="none"/>
+    
+  <text x="40" y="454" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">SPORTS</text>
+  <text x="360" y="454" text-anchor="end" fill="#6d6d74" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">#09</text>
+</svg>
